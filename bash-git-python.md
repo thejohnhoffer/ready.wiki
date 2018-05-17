@@ -1,4 +1,4 @@
-## Bash/Shell Setup
+## Bash
 
 Source: [Neon Education 2017](http://neondataskills.org/setup/setup-git-bash-Python).
 
@@ -27,7 +27,7 @@ The default shell in all versions of Mac OS X is bash, so no need to install any
 
 The default shell is usually bash. There is no need to install anything.
 
-## Git Setup
+## Git
 
 Git is a version control system that lets you track who made changes to what when and has options for easily updating a shared or public version of your code on [GitHub][2].
 
@@ -43,7 +43,7 @@ Install Git on Mac by [downloading](https://git-scm.com/download/mac) and runnin
 
 If Git is not already available on your machine you can install it via your package manager. For Debian/Ubuntu run `sudo apt-get install git` and for Fedora run `sudo yum install git`.
 
-##  Python Setup
+## Anaconda
 
 [Python][8] is a popular language for scientific computing and data science, as well as being a great for general-purpose programming.
 
