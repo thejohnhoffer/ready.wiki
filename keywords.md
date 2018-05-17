@@ -13,7 +13,7 @@ Keywords in Python programming language
 | [True](#true-false) | [def](#def) | [from](#from-import) | [nonlocal](#nonlocal) | [while](#while) |
 | [and](#and-or-not) | [del](#del) | [global](#global) | [not](#and-or-not) | [with](#with) |
 | [as](#as) | [elif](#if-else-elif) | [if](#if-else-elif) | [or](#and-or-not) | [yield](#yield) |
-| [assert](#assert) | [else](#if-else-elif) | [import](#from_import) | [pass](#pass) | | 
+| [assert](#assert) | [else](#if-else-elif) | [import](#from-import) | [pass](#pass) | | 
 | [break](#break-continue) | [except](#except-raise-try) | [in](#in) | [raise](#except-raise-try) | |
 
 Description of Keywords in Python with examples
