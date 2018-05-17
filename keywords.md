@@ -6,13 +6,13 @@ Keywords in Python programming language
 
 |   |   |   |   |   |
 |---|---|---|---|---|
-| [False](#true_false) | [class](#class) | [finally](#finally) | [is](#is) | [return](#return) |
-| [None](#none) | [continue](#break_continue) | [for](#for) | [lambda](#lambda) | [try](#except_raise_try) |
-| [True](#true_false) | [def](#def) | [from](#from_import) | [nonlocal](#nonlocal) | [while](#while) |
-| [and](#and_or_not) | [del](#del) | [global](#global) | [not](#and_or_not) | [with](#with) |
-| [as](#as) | [elif](#if_else_elif) | [if](#if_else_elif) | [or](#and_or_not) | [yield](#yield) |
-| [assert](#assert) | [else](#if_else_elif) | [import](#from_import) | [pass](#pass) | | 
-| [break](#break_continue) | [except](#except_raise_try) | [in](#in) | [raise](#except_raise_try) | |
+| [False](#true-false) | [class](#class) | [finally](#finally) | [is](#is) | [return](#return) |
+| [None](#none) | [continue](#break-continue) | [for](#for) | [lambda](#lambda) | [try](#except-raise--try) |
+| [True](#true-false) | [def](#def) | [from](#from-import) | [nonlocal](#nonlocal) | [while](#while) |
+| [and](#and-or--not) | [del](#del) | [global](#global) | [not](#and-or--not) | [with](#with) |
+| [as](#as) | [elif](#if_else_elif) | [if](#if-else--elif) | [or](#and-or--not) | [yield](#yield) |
+| [assert](#assert) | [else](#if-else--elif) | [import](#from_import) | [pass](#pass) | | 
+| [break](#break-continue) | [except](#except-raise--try) | [in](#in) | [raise](#except-raise--try) | |
 
 Description of Keywords in Python with examples
 -----------------------------------------------
