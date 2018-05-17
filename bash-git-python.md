@@ -19,7 +19,7 @@ Source: [Neon Education 2017](http://neondataskills.org/setup/setup-git-bash-Pyt
 
 This will provide you with both Git and Bash in the Git Bash program.
 
-#### Install Bash for Mac OS X
+#### Install Bash for Mac OS
 
 The default shell in all versions of Mac OS X is bash, so no need to install anything. You access bash from the Terminal (found in `/Applications/Utilities`).
 
@@ -31,15 +31,15 @@ The default shell is usually bash. There is no need to install anything.
 
 Git is a version control system that lets you track who made changes to what when and has options for easily updating a shared or public version of your code on [GitHub][2].
 
-#### Git for Windows
+#### Install Git for Windows
 
 Git should be installed on your computer as part of your Bash install.
 
-#### Git on Mac OS X
+#### Install Git on Mac OS
 
 Install Git on Mac by [downloading](https://git-scm.com/download/mac) and running the most recent installer.
 
-#### Git on Linux
+#### Install Git on Linux
 
 If Git is not already available on your machine you can install it via your package manager. For Debian/Ubuntu run `sudo apt-get install git` and for Fedora run `sudo yum install git`.
 
@@ -47,17 +47,17 @@ If Git is not already available on your machine you can install it via your pack
 
 [Python][8] is a popular language for scientific computing and data science, as well as being a great for general-purpose programming.
 
-####  Windows 
+####  Install Anaconda on Windows 
 
 Download and install [Anaconda][11]. Download the default Python 3.x installer, and make sure to check **Make Anaconda the default Python**.
 
-#### Mac OS X 
+####  Install Anaconda on Mac OS
 
 Download and install [Anaconda][11] from Continuum. Download the Python 3.x installer. For the graphical installer, use all of the defaults for installation. For the command-line installer open Terminal, navigate to the directory with the download then enter:
 
 `bash Anaconda3-4.3.1-MacOSX-x86_64.sh`
 
-#### Linux 
+####  Install Anaconda on Linux 
 
 Download the 3.x [installer][12] that matches your operating system and save it in your home folder. 
 
