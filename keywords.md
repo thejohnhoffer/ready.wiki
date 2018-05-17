@@ -7,12 +7,12 @@ Keywords in Python programming language
 |   |   |   |   |   |
 |---|---|---|---|---|
 | [False](#true-false) | [class](#class) | [finally](#finally) | [is](#is) | [return](#return) |
-| [None](#none) | [continue](#break-continue) | [for](#for) | [lambda](#lambda) | [try](#except-raise--try) |
+| [None](#none) | [continue](#break-continue) | [for](#for) | [lambda](#lambda) | [try](#except-raise-try) |
 | [True](#true-false) | [def](#def) | [from](#from-import) | [nonlocal](#nonlocal) | [while](#while) |
-| [and](#and-or--not) | [del](#del) | [global](#global) | [not](#and-or--not) | [with](#with) |
-| [as](#as) | [elif](#if_else_elif) | [if](#if-else--elif) | [or](#and-or--not) | [yield](#yield) |
-| [assert](#assert) | [else](#if-else--elif) | [import](#from_import) | [pass](#pass) | | 
-| [break](#break-continue) | [except](#except-raise--try) | [in](#in) | [raise](#except-raise--try) | |
+| [and](#and-or-not) | [del](#del) | [global](#global) | [not](#and-or-not) | [with](#with) |
+| [as](#as) | [elif](#if-else-elif) | [if](#if-else-elif) | [or](#and-or-not) | [yield](#yield) |
+| [assert](#assert) | [else](#if-else-elif) | [import](#from_import) | [pass](#pass) | | 
+| [break](#break-continue) | [except](#except-raise-try) | [in](#in) | [raise](#except-raise-try) | |
 
 Description of Keywords in Python with examples
 -----------------------------------------------
@@ -95,7 +95,7 @@ Although this function has a `return` statement, it is not reached in every case
 
 If we give the function an odd number, `None` is returned implicitly.
 
-### and, or , not
+### and, or, not
 
 `and`, `or`, `not` are the logical operators in Python. `and` will result into `True` only if both the operands are `True`. The truth table for `and` is given below:
 
