@@ -31,7 +31,7 @@ The default shell is usually bash. There is no need to install anything.
 
 Git is a version control system that lets you track who made changes to what when and has options for easily updating a shared or public version of your code on [GitHub][2].
 
-#### Install Git for Windows
+#### Install Git on Windows
 
 Git should be installed on your computer as part of your Bash install.
 
